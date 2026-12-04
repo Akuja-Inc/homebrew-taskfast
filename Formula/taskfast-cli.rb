@@ -1,25 +1,25 @@
 class TaskfastCli < Formula
   desc "`taskfast` CLI: worker + poster hot-loop operations, JSON-envelope output."
   homepage "https://github.com/Akuja-Inc/taskfast-cli"
-  version "1.0.0"
+  version "2.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v1.0.0/taskfast-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "9902da0be9afc6d5045b03eb0d001a17c3e9b8d8f98241181d5d7408bf1e9ca3"
+      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v2.0.0/taskfast-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "14cf6f63f13a21f358164b282e1ef4a27ba7b89bd56ff03bd10fc241f288ef83"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v1.0.0/taskfast-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "405459c5f3fa2613daa990b4ec1b0b02d23427ebd4d4dd38dfe202bc8a6a23e6"
+      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v2.0.0/taskfast-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "9c57b00fbeb658d2ee9abbdeb27f1275eca5d53b73d532586bfff468843469fe"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v1.0.0/taskfast-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "58a13bb9eea7b6914d764a443bfbb1f6210a06dd9488b1fe4a6d45c79bedd0d8"
+      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v2.0.0/taskfast-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e37c6d22ccea3cc1c535c6e8e206a3c7995cb6f1e8fc8a5ab1e464054d2a314d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v1.0.0/taskfast-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "68ff6dd768d913918e3830b6e73bde09b22b7d7a77db0c37909270f74a6eb8b6"
+      url "https://github.com/Akuja-Inc/taskfast-cli/releases/download/taskfast-cli-v2.0.0/taskfast-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "56ac05e06fb6f1a563e86f509051abc77717acf1ab93afbc2ca9094cb2f4dcf5"
     end
   end
   license "MIT"
